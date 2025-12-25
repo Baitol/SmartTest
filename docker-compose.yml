@@ -4,11 +4,11 @@ services:
 
   app:
     build:
-      context: laravel
+      context: SmartLaravel
       dockerfile: Dockerfile
     container_name: smart-app
     volumes:
-      - ./laravel:/var/www/html
+      - ./SmartLaravel:/var/www/html
     working_dir: /var/www/html
     ports:
       - "8000:8000"
